@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;background:#f8f9fa}
+.App{min-height:100vh}
+.product-card img{object-fit:cover}
+
+/* Admin Dashboard Styles */
+.stat-card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+}
+
+.stat-icon {
+  opacity: 0.7;
+}
+
+/* Table improvements */
+.table-responsive {
+  border-radius: 8px;
+}
+
+/* Modal improvements */
+.modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+/* Badge improvements */
+.badge {
+  font-size: 0.75em;
+}

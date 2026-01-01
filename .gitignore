@@ -1,0 +1,4 @@
+# Root level
+node_modules
+.env
+.env.local
